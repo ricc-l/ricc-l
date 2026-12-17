@@ -1,5 +1,5 @@
-Civil Engineering PHD student @ UniPD
+Civil Engineering PHD candidate @ UniPD
 
-Studying Non-linear Finite Element and Discrete Element analyses mainly for concrete.
+Non-linear Finite Element, Discrete Element and other simluation methods mainly for concrete.
 
 Note: research repos are on Gitlab's selfhosted instance of our Department, some repos may still be mirrored here.
